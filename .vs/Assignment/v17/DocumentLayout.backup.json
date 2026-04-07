@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Hammad\\App_VS\\Assignment\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F776DBF5-6212-4ED8-BDF7-F2E72ED10833}|Assignment\\Assignment.csproj|d:\\hammad\\app_vs\\assignment\\assignment\\services\\implementation\\ipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776DBF5-6212-4ED8-BDF7-F2E72ED10833}|Assignment\\Assignment.csproj|solutionrelative:assignment\\services\\implementation\\ipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F776DBF5-6212-4ED8-BDF7-F2E72ED10833}|Assignment\\Assignment.csproj|d:\\hammad\\app_vs\\assignment\\assignment\\models\\ipapiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776DBF5-6212-4ED8-BDF7-F2E72ED10833}|Assignment\\Assignment.csproj|solutionrelative:assignment\\models\\ipapiresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F776DBF5-6212-4ED8-BDF7-F2E72ED10833}|Assignment\\Assignment.csproj|d:\\hammad\\app_vs\\assignment\\assignment\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776DBF5-6212-4ED8-BDF7-F2E72ED10833}|Assignment\\Assignment.csproj|solutionrelative:assignment\\controllers\\logscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F776DBF5-6212-4ED8-BDF7-F2E72ED10833}|Assignment\\Assignment.csproj|d:\\hammad\\app_vs\\assignment\\assignment\\services\\interfaces\\iipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F776DBF5-6212-4ED8-BDF7-F2E72ED10833}|Assignment\\Assignment.csproj|solutionrelative:assignment\\services\\interfaces\\iipservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IpApiResponse.cs",
+              "DocumentMoniker": "D:\\Hammad\\App_VS\\Assignment\\Assignment\\Models\\IpApiResponse.cs",
+              "RelativeDocumentMoniker": "Assignment\\Models\\IpApiResponse.cs",
+              "ToolTip": "D:\\Hammad\\App_VS\\Assignment\\Assignment\\Models\\IpApiResponse.cs",
+              "RelativeToolTip": "Assignment\\Models\\IpApiResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:24:49.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LogsController.cs",
+              "DocumentMoniker": "D:\\Hammad\\App_VS\\Assignment\\Assignment\\Controllers\\LogsController.cs",
+              "RelativeDocumentMoniker": "Assignment\\Controllers\\LogsController.cs",
+              "ToolTip": "D:\\Hammad\\App_VS\\Assignment\\Assignment\\Controllers\\LogsController.cs",
+              "RelativeToolTip": "Assignment\\Controllers\\LogsController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:14:27.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IIpService.cs",
+              "DocumentMoniker": "D:\\Hammad\\App_VS\\Assignment\\Assignment\\Services\\Interfaces\\IIpService.cs",
+              "RelativeDocumentMoniker": "Assignment\\Services\\Interfaces\\IIpService.cs",
+              "ToolTip": "D:\\Hammad\\App_VS\\Assignment\\Assignment\\Services\\Interfaces\\IIpService.cs",
+              "RelativeToolTip": "Assignment\\Services\\Interfaces\\IIpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:09:49.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IpService.cs",
+              "DocumentMoniker": "D:\\Hammad\\App_VS\\Assignment\\Assignment\\Services\\Implementation\\IpService.cs",
+              "RelativeDocumentMoniker": "Assignment\\Services\\Implementation\\IpService.cs",
+              "ToolTip": "D:\\Hammad\\App_VS\\Assignment\\Assignment\\Services\\Implementation\\IpService.cs*",
+              "RelativeToolTip": "Assignment\\Services\\Implementation\\IpService.cs*",
+              "ViewState": "AgIAABMAAAAAAAAAAAAYwB4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T11:09:39.698Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
